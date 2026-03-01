@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>MI PAGINA WEB</title>
+
+<style>
+
+body {
+
+
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: #FFFF00; /* Fondo Amarillo */
+}
+.foto{
+    display: block;
+    margin: 30px auto;
+    width: 150px;
+    border-radius: 50%;
+}
+
+/* Título */
+h1{
+    text-align: center;
+    padding: 20px;
+    color: black;
+}
+
+/* Bloque de información */
+.contenedor{
+    background-color: #d9dde2; 
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    padding: 20px 40px;
+    border-radius: 5px;
+}
+
+/* Lista */
+ul{
+    list-style-type: disc;
+}
+
+/* Texto en negrilla */
+strong{
+    font-weight: bold;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>MI PAGINA WEB</h1>
+<!-- Imagen -->
+<img src="foto.jpg" class="foto" alt="Mi Foto">
+
+<div class="contenedor">
+    <h1>Datos Personales</h1>
+    <ul>
+        <li><strong>Nombre Completo:</strong><br> Ignacio Flores Morales</li><br>
+
+        <li><strong>Sexo:</strong><br> Masculino</li><br>
+
+        <li><strong>Lugar de nacimiento:</strong><br> La Paz - Bolivia </li><br>
+
+        <li><strong>Lugar de residencia:</strong><br> Calle Linares N°11</li><br>
+
+        <li><strong>Número de telefono :</strong><br> 73464711</li>
+    </ul>
+</div>
+
+<h1>Idiomas</h1>
+
+<div class="contenedor">
+    <ul>
+        <li><strong>Español:</strong><br> Primera lengua (lengua materna)</li><br>
+
+        <li><strong>Ingles :</strong><br> B1-B2 (intermedio) </li><br>
+    </ul>
+</div>
+
+<h1>Formacion Academica</h1>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: #FFFF00;
+}
+
+/* Contenedor general */
+.contenedor{
+    display: flex;              /* Activa modo columnas */
+    justify-content: center;    /* Centra los bloques */
+    gap: 20px;                  /* Espacio entre bloques */
+    padding: 40px;
+    flex-wrap: wrap;            /* Permite que bajen si la pantalla es pequeña */
+}
+
+/* Cada bloque */
+.bloque{
+    background-color: #d9dde2;
+    width: 300px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Títulos */
+.bloque h3{
+    margin-top: 0;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="bloque">
+        
+        <h3>Educación Inicial Escolarizada</h3>
+        <ul>
+            <li>Jardin de niños Kinder Municipal, Sucre (2012-2013)</li>
+        </ul>
+    </div>
+
+    <div class="bloque">
+        <h3>Educación de Nivel Primario-Secundario</h3>
+        <ul>
+            <li>Colegio Alexander Von Humboldt , Sucre (2014-2025)</li>
+        </ul>
+    </div>
+
+<h1>Logros-Cursos extracurriculares</h1>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color: #FFFF00;
+}
+
+/* Contenedor general */
+.contenedor{
+    display: flex;              /* Activa modo columnas */
+    justify-content: center;    /* Centra los bloques */
+    gap: 20px;                  /* Espacio entre bloques */
+    padding: 40px;
+    flex-wrap: wrap;            /* Permite que bajen si la pantalla es pequeña */
+}
+
+/* Cada bloque */
+.bloque{
+    background-color: #d9dde2;
+    width: 300px;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+/* Títulos */
+.bloque h3{
+    margin-top: 0;
+}
+
+ul{
+    padding-left: 20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="contenedor">
+
+    <div class="bloque">
+        
+        <h3>Logros Academicos-Deportivos</h3>
+        <ul>
+            <li>Diploma de Honor 3er lugar </li>
+        </ul>
+            <li>Aprovacion del examen de Olimpiadas (Energias e Hidrocarburos) </li>
+        </ul>
+            <li>certificado de participacion en competicion de kick-boxing</li>
+        </ul>
+
+    </div>
+
+    <div class="bloque">
+        <h3>Cursos extracurriculares</h3>
+        <ul>
+            <li>Curso de idiomas (Ingles) en Curex</li>
+        </ul>
+            <li>Cursos de Robotica-Domotica</li>
+        </ul>
+    </div>    
+
+
+</style>
+</head>
+
+<body>
+
+<h1>Motivacion Personal</h1>
+
+<div class="contenedor">
+    </li><br>Estudiar la carrera de Ciencias de la Computación representa una decisión estratégica en el mundo actual, profundamente marcado por la tecnología digital.
+Vivimos en una era donde casi todas las actividades humanas dependen de sistemas informáticos, desde la comunicación hasta la economía global.
+Por ello, formarse en esta disciplina permite comprender los fundamentos que hacen posible el funcionamiento de las computadoras y el software.
+No se trata solo de aprender a programar, sino de desarrollar pensamiento lógico, analítico y creativo para resolver problemas complejos.
+Las Ciencias de la Computación estudian algoritmos, estructuras de datos, inteligencia artificial, redes y sistemas operativos, entre otros campos esenciales.
+Este conocimiento brinda la capacidad de crear soluciones innovadoras que pueden transformar industrias enteras.
+Además, es una de las carreras con mayor demanda laboral a nivel mundial.
+Empresas de todos los sectores necesitan especialistas capaces de diseñar, mantener y mejorar sistemas tecnológicos.
+La posibilidad de trabajar de forma remota amplía las oportunidades profesionales más allá de las fronteras nacionales.
+Otro aspecto relevante es la constante evolución del área tecnológica.
+Cada año surgen nuevos avances en inteligencia artificial, ciberseguridad, ciencia de datos y desarrollo de software.
+Quien estudia esta carrera se mantiene en un proceso continuo de aprendizaje y actualización.
+También es una profesión que fomenta la innovación y el emprendimiento.
+Muchos proyectos tecnológicos exitosos comenzaron como ideas desarrolladas por estudiantes o jóvenes profesionales.
+Las Ciencias de la Computación permiten participar en la creación de aplicaciones, videojuegos, plataformas digitales y herramientas educativas.
+Asimismo, esta disciplina tiene un impacto social significativo.
+La tecnología puede mejorar la educación, optimizar servicios de salud y facilitar la comunicación en comunidades alejadas.
+En países en desarrollo, formar profesionales en computación fortalece la economía digital y la competitividad internacional.
+La carrera también desarrolla habilidades transferibles, como el trabajo en equipo y la gestión de proyectos.
+Estas competencias son valiosas en cualquier ámbito profesional.
+Estudiar Ciencias de la Computación implica asumir el reto de comprender cómo funciona el mundo digital.
+Es una inversión en el futuro, tanto personal como profesional.
+Por todas estas razones, elegir esta carrera significa apostar por una formación con amplias oportunidades y un impacto duradero en la sociedad</strong><br>
